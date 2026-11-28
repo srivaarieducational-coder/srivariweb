@@ -181,6 +181,22 @@ function CollegesPage() {
         </div>
       </header>
 
+      <nav className="colleges-quick-nav" aria-label="Jump to college types">
+        <div className="container colleges-quick-nav__inner">
+          <a className="colleges-quick-nav__link" href="#engineering-colleges">
+            <GraduationCap size={17} aria-hidden="true" />
+            <span>Engineering</span>
+          </a>
+          <a className="colleges-quick-nav__link" href="#medical-colleges">
+            <Building size={17} aria-hidden="true" />
+            <span>Medical</span>
+          </a>
+          <a className="colleges-quick-nav__link" href="#distance-universities">
+            <Compass size={17} aria-hidden="true" />
+            <span>Distance Education</span>
+          </a>
+        </div>
+      </nav>
 
 
       {/* 3. SHOWCASE SECTIONS */}

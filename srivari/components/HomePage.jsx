@@ -11,9 +11,11 @@ import {
   Landmark,
   Mail,
   MapPin,
+  Navigation,
   Phone,
   ShieldCheck,
   Users,
+  CalendarDays,
 } from 'lucide-react'
 import { useEffect } from 'react'
 import { useRouter } from 'next/router'
@@ -33,6 +35,23 @@ const statsData = [
   { value: '300+', label: 'Partner Institutions', icon: Landmark },
   { value: '10K+', label: 'Students Guided', icon: Users },
   { value: '95%', label: 'Student Satisfaction', icon: Heart },
+]
+
+const branchLocations = [
+  {
+    name: 'Karimangalam',
+    label: 'Main Branch',
+    address: '99/3 Agram Main Road, Karimangalam, Dharmapuri District, Tamil Nadu - 635111',
+    mapLink: 'https://www.google.com/maps/search/?api=1&query=99%2F3%20Agram%20Main%20Road%2C%20Karimangalam%2C%20Dharmapuri%20District%2C%20Tamil%20Nadu%20-%20635111',
+    phone: contactInfo.phoneHref,
+  },
+  {
+    name: 'Trichy',
+    label: 'Our Branch',
+    address: 'Welcome Complex, Race Course, Trichy, Tamil Nadu - 620021',
+    mapLink: 'https://www.google.com/maps/search/?api=1&query=Welcome%20Complex%2C%20Race%20Course%2C%20Trichy%2C%20Tamil%20Nadu%20-%20620021',
+    phone: contactInfo.phoneHref,
+  },
 ]
 
 function HomePage() {
@@ -327,21 +346,38 @@ function HomePage() {
             </div>
 
             {/* Map & In-Person Advisory Card */}
-            <div className="map-placeholder reveal-fade-up">
-              <div className="map-placeholder__icon-wrapper">
-                <MapPin size={28} aria-hidden="true" />
-              </div>
-              <strong className="map-placeholder__title">Our Branches</strong>
-              <div className="map-placeholder__branches">
-                {contactInfo.officeLocations.map((location) => (
-                  <div className="map-placeholder__branch" key={location.label}>
-                    <strong>{location.label}</strong>
-                    <span>{location.address}</span>
-                  </div>
+            <section className="home-branches reveal-fade-up" aria-labelledby="home-branches-title">
+              <header className="home-branches__header">
+                <span className="home-branches__pin" aria-hidden="true"><MapPin size={23} /></span>
+                <span className="home-branches__eyebrow">VISIT US</span>
+                <h2 id="home-branches-title" className="home-branches__title">Our Branches</h2>
+                <span className="home-branches__underline" aria-hidden="true" />
+              </header>
+              <div className="home-branches__grid">
+                {branchLocations.map((branch, index) => (
+                  <article className="home-branch-card reveal-fade-up" key={branch.name} style={{ transitionDelay: `${index * 120}ms` }}>
+                    <span className="home-branch-card__accent" aria-hidden="true" />
+                    <div className="home-branch-card__content">
+                      <span className={`home-branch-card__badge${index === 0 ? ' home-branch-card__badge--main' : ''}`}>{branch.label}</span>
+                      <h3 className="home-branch-card__city">{branch.name}</h3>
+                      <address className="home-branch-card__address">{branch.address}</address>
+                      <div className="home-branch-card__actions">
+                        <a className="home-branch-card__button home-branch-card__button--primary" href={branch.mapLink} target="_blank" rel="noreferrer" aria-label={`Get directions to ${branch.name}`}>
+                          <Navigation size={15} aria-hidden="true" /> Get Directions
+                        </a>
+                        <a className="home-branch-card__button home-branch-card__button--secondary" href={branch.phone} aria-label={`Call Sri Vaari Educational Groups about ${branch.name}`}>
+                          <Phone size={15} aria-hidden="true" /> Call
+                        </a>
+                      </div>
+                    </div>
+                  </article>
                 ))}
               </div>
-              <span className="map-placeholder__note">In-person counselling sessions available by appointment</span>
-            </div>
+              <div className="home-branches__note">
+                <CalendarDays size={15} aria-hidden="true" />
+                <span>In-person counselling sessions available by appointment</span>
+              </div>
+            </section>
           </div>
 
           {/* Right Column: Direct Enquiry Form Panel */}

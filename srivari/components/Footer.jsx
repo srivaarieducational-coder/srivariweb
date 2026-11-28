@@ -46,7 +46,7 @@ function Footer() {
         </div>
 
         {/* Column 1: Explore */}
-        <div className="site-footer__col">
+        <div className="site-footer__col site-footer__explore">
           <h3 className="site-footer__heading">Explore</h3>
           <ul className="site-footer__nav-list">
             <li><Link href="/">Home</Link></li>
