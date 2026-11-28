@@ -107,7 +107,7 @@ function Footer() {
       {/* Bottom Bar */}
       <div className="container site-footer__bottom">
         <p className="site-footer__copyright">
-          © {currentYear} Sri Vaari Educational Counselling. All rights reserved. Built for student success.
+          © {currentYear} Sri Vaari Educational Groups. All rights reserved. Built for student success.
         </p>
         <div className="site-footer__legal-links">
           <Link href="/terms-and-conditions" className="site-footer__legal-link">

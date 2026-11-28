@@ -24,12 +24,12 @@ function DistanceCollegeCoursesPage() {
     distanceUniversities.find((u) => u.id === slug) || distanceUniversities[0]
 
   useEffect(() => {
-    document.title = `${currentUniversity.name} - Distance Mode Courses | Sri Vaari`
+    document.title = `${currentUniversity.name} - Distance Mode Courses | Sri Vaari Educational Groups`
     const metaDesc = document.querySelector('meta[name="description"]')
     if (metaDesc) {
       metaDesc.setAttribute(
         'content',
-        `Explore approved UG, PG, MBA, B.Ed, and MCA distance education courses at ${currentUniversity.name} with Sri Vaari Educational Counselling.`
+        `Explore approved UG, PG, MBA, B.Ed, and MCA distance education courses at ${currentUniversity.name} with Sri Vaari Educational Groups.`
       )
     }
     window.scrollTo({ top: 0, behavior: 'smooth' })

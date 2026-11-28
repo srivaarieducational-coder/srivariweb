@@ -150,7 +150,7 @@ export const testimonials = [
     detail: 'B.E. Computer Science · Chennai',
     avatar: '/images/testimonials/aarav.jpg',
     discipline: 'engineering',
-    quote: 'After 12th results, we were confused about cut-offs. Sri Vaari sat with us, explained every college option openly, and guided me into PSG College of Technology.',
+    quote: 'After 12th results, we were confused about cut-offs. Sri Vaari Educational Groups sat with us, explained every college option openly, and guided me into PSG College of Technology.',
   },
   {
     name: 'Meera S',
@@ -170,7 +170,7 @@ export const testimonials = [
     detail: 'Allied Health Sciences · Madurai',
     avatar: '/images/testimonials/riya.jpg',
     discipline: 'healthcare',
-    quote: 'Finding a genuine paramedical college with real hospital training was stressful. Sri Vaari verified campuses and guided all my admission paperwork at KMCH.',
+    quote: 'Finding a genuine paramedical college with real hospital training was stressful. Sri Vaari Educational Groups verified campuses and guided all my admission paperwork at KMCH.',
   },
   {
     name: 'Karthik R',

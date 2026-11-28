@@ -80,7 +80,7 @@ function SriVaariEmblem({ className = '', style = {} }) {
       {/* Center User Logo (Rendered crisp white inside the blue disc) */}
       <img
         src="/logo.png"
-        alt="Sri Vaari Logo"
+        alt="Sri Vaari Educational Groups Logo"
         className="sri-vaari-emblem__logo"
         width="60"
         height="60"

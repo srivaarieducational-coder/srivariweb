@@ -16,21 +16,21 @@ function DomesticStudyPage() {
   // Update page title and meta description dynamically
   useEffect(() => {
     if (slug && course) {
-      document.title = `${course.title} | Sri Vaari Educational Counselling`
+      document.title = `${course.title} | Sri Vaari Educational Groups`
       const metaDesc = document.querySelector('meta[name="description"]')
       if (metaDesc) {
         metaDesc.setAttribute(
           'content',
-          `Complete guide to ${course.title} admissions, eligibility, duration, fees, salary, and career opportunities at Sri Vaari Educational Counselling.`
+          `Complete guide to ${course.title} admissions, eligibility, duration, fees, salary, and career opportunities at Sri Vaari Educational Groups.`
         )
       }
     } else {
-      document.title = 'Domestic Studies - Choose Your Desired Career | Sri Vaari Educational Counselling'
+      document.title = 'Domestic Studies - Choose Your Desired Career | Sri Vaari Educational Groups'
       const metaDesc = document.querySelector('meta[name="description"]')
       if (metaDesc) {
         metaDesc.setAttribute(
           'content',
-          'Explore premier domestic degree programs across Medical, AYUSH, Engineering, Healthcare, Law, and Sciences with expert guidance from Sri Vaari Educational Counselling.'
+          'Explore premier domestic degree programs across Medical, AYUSH, Engineering, Healthcare, Law, and Sciences with expert guidance from Sri Vaari Educational Groups.'
         )
       }
     }

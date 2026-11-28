@@ -15,12 +15,12 @@ function DistanceEducationPage() {
   const { openEnquiry } = useEnquiry()
 
   useEffect(() => {
-    document.title = 'Distance Mode Education | UGC-DEB Approved Degree Programs | Sri Vaari'
+    document.title = 'Distance Mode Education | UGC-DEB Approved Degree Programs | Sri Vaari Educational Groups'
     const metaDesc = document.querySelector('meta[name="description"]')
     if (metaDesc) {
       metaDesc.setAttribute(
         'content',
-        'Explore UGC-DEB approved Distance Mode UG, PG, and Diploma degrees from premier universities in Tamil Nadu and India with Sri Vaari Educational Counselling.'
+        'Explore UGC-DEB approved Distance Mode UG, PG, and Diploma degrees from premier universities in Tamil Nadu and India with Sri Vaari Educational Groups.'
       )
     }
   }, [])

@@ -78,7 +78,7 @@ function MobileDrawer({ isOpen, onClose }) {
         aria-label="Mobile navigation menu"
       >
         <div className="mobile-drawer__content">
-          {/* Header with Sri Vaari Logo and Close Button */}
+          {/* Header with Sri Vaari Educational Groups Logo and Close Button */}
           <div className="mobile-drawer__header">
             <Logo onNavigate={onClose} />
             <button

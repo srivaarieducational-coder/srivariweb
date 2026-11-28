@@ -71,7 +71,7 @@ function AdmissionsPopup() {
         className="admissions-popup__dialog"
         role="dialog"
         aria-modal="true"
-        aria-label="Sri Vaari 2026–27 Admissions Announcement"
+        aria-label="Sri Vaari Educational Groups 2026–27 Admissions Announcement"
         onClick={(e) => e.stopPropagation()}
       >
         <button
@@ -87,7 +87,7 @@ function AdmissionsPopup() {
         <div className="admissions-popup__image-card">
           <img
             src="/images/sri-vaari-admissions-2026.png"
-            alt="Sri Vaari Educational Group of Institutions - 2026–27 Admissions Open"
+            alt="Sri Vaari Educational Groups - 2026–27 Admissions Open"
             className="admissions-popup__image"
           />
         </div>

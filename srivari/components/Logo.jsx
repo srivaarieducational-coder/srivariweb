@@ -18,16 +18,16 @@ function Logo({ onNavigate, isDark = false }) {
       className={`brand ${isDark ? 'brand--dark' : ''}`.trim()} 
       href="/" 
       onClick={handleClick} 
-      aria-label="Sri Vaari home"
+      aria-label="Sri Vaari Educational Groups home"
     >
       <img
         src="/logo.png"
-        alt="Sri Vaari Logo"
+        alt="Sri Vaari Educational Groups Logo"
         className="brand__img"
         width="44"
         height="44"
       />
-      <span className="brand__text">Sri Vaari</span>
+      <span className="brand__text">Sri Vaari Educational Groups</span>
     </Link>
   )
 }

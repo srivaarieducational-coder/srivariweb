@@ -441,7 +441,7 @@ export const domesticStudiesList = [
     tagline: 'Strategic score mapping, cut-off predictions, and medical seat counselling.',
     category: 'Sciences & Entrance',
     description:
-      'The National Eligibility cum Entrance Test (NEET-UG) is India’s sole and mandatory entrance gateway conducted by the National Testing Agency (NTA) for admission into MBBS, BDS, BAMS, BSMS, BUMS, BHMS, and B.V.Sc programs across all government, private, and deemed medical colleges. Sri Vaari provides expert mentorship encompassing cut-off predictions, institutional profiling, All India Quota (MCC) counselling, State Quota seat allocation strategies, and category reservation optimization. We guide students and parents through every critical documentation stage to secure the best medical seat within their score and budget.',
+      'The National Eligibility cum Entrance Test (NEET-UG) is India’s sole and mandatory entrance gateway conducted by the National Testing Agency (NTA) for admission into MBBS, BDS, BAMS, BSMS, BUMS, BHMS, and B.V.Sc programs across all government, private, and deemed medical colleges. Sri Vaari Educational Groups provides expert mentorship encompassing cut-off predictions, institutional profiling, All India Quota (MCC) counselling, State Quota seat allocation strategies, and category reservation optimization. We guide students and parents through every critical documentation stage to secure the best medical seat within their score and budget.',
     particulars: {
       courseName: 'NEET-UG Medical Guidance',
       fullForm: 'National Eligibility cum Entrance Test (Undergraduate)',
@@ -465,7 +465,7 @@ export const domesticStudiesList = [
     tagline: 'JoSAA/CSAB choice-filling and top engineering college admissions advisory.',
     category: 'Sciences & Entrance',
     description:
-      'The Joint Entrance Examination (JEE), comprising JEE Main and JEE Advanced, is India’s premier national engineering examination for entry into the Indian Institutes of Technology (IITs), National Institutes of Technology (NITs), IIITs, and premier government-funded technical institutions (GFTIs). Sri Vaari delivers dedicated guidance on score mapping, percentile analysis, JoSAA (Joint Seat Allocation Authority) counselling, CSAB special rounds, and state engineering counselling (TNEA/KEA). Our advisors assist students in pinpointing high-placement branches and securing top-tier engineering seats.',
+      'The Joint Entrance Examination (JEE), comprising JEE Main and JEE Advanced, is India’s premier national engineering examination for entry into the Indian Institutes of Technology (IITs), National Institutes of Technology (NITs), IIITs, and premier government-funded technical institutions (GFTIs). Sri Vaari Educational Groups delivers dedicated guidance on score mapping, percentile analysis, JoSAA (Joint Seat Allocation Authority) counselling, CSAB special rounds, and state engineering counselling (TNEA/KEA). Our advisors assist students in pinpointing high-placement branches and securing top-tier engineering seats.',
     particulars: {
       courseName: 'JEE Engineering Guidance',
       fullForm: 'Joint Entrance Examination (JEE Main & JEE Advanced)',
@@ -489,7 +489,7 @@ export const domesticStudiesList = [
     tagline: 'Scientific psychometric testing to discover your optimal career pathway.',
     category: 'Sciences & Entrance',
     description:
-      'The Sri Vaari Scientific Aptitude & Psychometric Assessment is an individualized diagnostic evaluation designed to accurately map a student’s natural cognitive strengths, logical reasoning, numerical aptitude, spatial visualization, and personality orientation to appropriate professional degrees. Administered under certified career counselors and educational psychologists, this 2 to 3-hour assessment eliminates confusion between medicine, engineering, management, and civil services, providing students and parents with a clear, unbiased roadmap for undergraduate stream selection.',
+      'The Sri Vaari Educational Groups Scientific Aptitude & Psychometric Assessment is an individualized diagnostic evaluation designed to accurately map a student’s natural cognitive strengths, logical reasoning, numerical aptitude, spatial visualization, and personality orientation to appropriate professional degrees. Administered under certified career counselors and educational psychologists, this 2 to 3-hour assessment eliminates confusion between medicine, engineering, management, and civil services, providing students and parents with a clear, unbiased roadmap for undergraduate stream selection.',
     particulars: {
       courseName: 'Aptitude & Career Assessment',
       fullForm: 'Differential Aptitude & Psychometric Career Profiling Battery',
@@ -498,7 +498,7 @@ export const domesticStudiesList = [
       eligibility: 'Students of Class 10, 11, 12, or Undergraduate Seekers seeking course clarity',
       entranceExams: 'Standardized Psychometric & Differential Aptitude Test (DAT)',
       medium: 'English / Tamil',
-      courseFees: 'Complimentary with Sri Vaari Full-Course Admissions Mentorship',
+      courseFees: 'Complimentary with Sri Vaari Educational Groups Full-Course Admissions Mentorship',
       salaryPackage: 'Maximum clarity leading to high-growth, high-satisfaction career paths',
       jobs: 'Empowered identification of best-fit careers in Healthcare, Tech, Corporate Law, Design, or Civil Services',
     },

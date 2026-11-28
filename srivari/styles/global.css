@@ -1,5 +1,5 @@
 /* ==========================================================================
-   SRI VAARI EDUCATIONAL COUNSELLING
+   SRI VAARI EDUCATIONAL GROUPS
    Human-Designed, Balanced Density UI Design System
    ========================================================================== */
 
@@ -19,7 +19,7 @@
   --color-primary-600: #005ce6;
   /* Rich electric blue */
   --color-primary-500: #0066ff;
-  /* Signature Sri Vaari Electric Blue */
+  /* Signature Sri Vaari Educational Groups Electric Blue */
   --color-primary-400: #388bfd;
   /* Sky blue */
   --color-primary-200: #cbd5e1;
@@ -791,13 +791,15 @@ main {
 
 .brand__text {
   font-family: var(--font-display);
-  font-size: 1.35rem;
+  font-size: 1.05rem;
   font-weight: 850;
   letter-spacing: -0.02em;
   color: #0a2558;
-  white-space: nowrap;
+  line-height: 1.05;
+  white-space: normal;
+  max-width: 15rem;
   flex-shrink: 0;
-  /* Signature Deep Royal Navy from Sri Vaari logo */
+  /* Signature Deep Royal Navy from Sri Vaari Educational Groups logo */
 }
 
 .brand--dark {
@@ -820,9 +822,16 @@ main {
 .brand--dark .brand__text {
   color: #ffffff;
   /* White text for dark surfaces like the footer */
-  font-size: 1.35rem;
+  font-size: 1.05rem;
   font-weight: 850;
   letter-spacing: -0.02em;
+}
+
+@media (max-width: 58rem) {
+  .brand__text {
+    max-width: 10rem;
+    font-size: 0.88rem;
+  }
 }
 
 .site-header {
@@ -3412,7 +3421,7 @@ main {
   transform: translateX(-50%) scale(1.09);
 }
 
-/* 4 Tailored Studio Background Colors (Adopted to image content & Sri Vaari brand palette) */
+/* 4 Tailored Studio Background Colors (Adopted to image content & Sri Vaari Educational Groups brand palette) */
 /* 1. Corporate Leadership / Mentorship Team: Royal Executive Blue */
 .hero-image-card__slide--bg-1 {
   background: radial-gradient(circle at 50% 20%, #1e40af 0%, #1e3a8a 35%, #0f2759 65%, #08173e 100%) !important;
@@ -3563,7 +3572,7 @@ main {
   filter: drop-shadow(0 6px 20px rgba(10, 37, 88, 0.35));
 }
 
-/* Sri Vaari Emblem Badge & Center Logo */
+/* Sri Vaari Educational Groups Emblem Badge & Center Logo */
 .sri-vaari-emblem {
   position: relative;
   width: 100%;
@@ -3994,7 +4003,7 @@ main {
 }
 
 /* ==========================================================================
-   WHY CHOOSE SRI VAARI BANNER (Matches Reference Screenshot)
+   WHY CHOOSE SRI VAARI EDUCATIONAL GROUPS BANNER (Matches Reference Screenshot)
    ========================================================================== */
 .why-choose-banner {
   position: relative;
@@ -9230,7 +9239,7 @@ a.site-footer__contact-link:hover .site-footer__contact-icon svg {
   text-overflow: ellipsis;
 }
 
-/* Card 2: Sri Vaari Promo Card */
+/* Card 2: Sri Vaari Educational Groups Promo Card */
 .domestic-promo-card {
   position: relative;
   overflow: hidden;
@@ -10895,7 +10904,7 @@ a.site-footer__contact-link:hover .site-footer__contact-icon svg {
 
 /* ==========================================================================
    MOTION DESIGN SYSTEM (Enhanced Smooth Animations & Micro-Interactions)
-   Sri Vaari Educational Counselling
+   Sri Vaari Educational Groups
    ========================================================================== */
 
 /* --- 1. Page Route Transition --- */

@@ -8,12 +8,12 @@ function SchoolCoursesPage() {
   const { openEnquiry } = useEnquiry()
 
   useEffect(() => {
-    document.title = 'Courses for 10th, 11th & 12th | NIOS & Open Schooling | Sri Vaari'
+    document.title = 'Courses for 10th, 11th & 12th | NIOS & Open Schooling | Sri Vaari Educational Groups'
     const metaDesc = document.querySelector('meta[name="description"]')
     if (metaDesc) {
       metaDesc.setAttribute(
         'content',
-        'Direct admission, Transfer of Credit (TOC), and coaching guidance for 10th, 11th, and 12th standards through NIOS and recognized Open Boards at Sri Vaari Educational Counselling.'
+        'Direct admission, Transfer of Credit (TOC), and coaching guidance for 10th, 11th, and 12th standards through NIOS and recognized Open Boards at Sri Vaari Educational Groups.'
       )
     }
   }, [])

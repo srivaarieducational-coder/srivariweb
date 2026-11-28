@@ -137,7 +137,7 @@ function AbroadCountryDetail({ country, onContact }) {
               type="button"
               className="button button--primary abroad-promo-btn"
               onClick={onContact}
-              aria-label={`Contact Sri Vaari for MBBS in ${country.name}`}
+              aria-label={`Contact Sri Vaari Educational Groups for MBBS in ${country.name}`}
             >
               <span>Contact Now</span>
               <ArrowRight size={18} aria-hidden="true" />

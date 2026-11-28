@@ -8,7 +8,7 @@ const heroSlides = [
     fallbackSrc: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80',
     alt: 'Welcome to Sri Vaari Educational Groups - A Brighter Tomorrow Begins Here',
     title: 'WELCOME TO SRI VAARI EDUCATIONAL GROUPS',
-    lines: ['WELCOME TO SRI VAARI', 'EDUCATIONAL GROUPS'],
+    lines: ['WELCOME TO SRI VAARI EDUCATIONAL', 'GROUPS'],
     bgClass: 'hero-image-card__slide--bg-1',
   },
   {

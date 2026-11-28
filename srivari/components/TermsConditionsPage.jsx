@@ -42,7 +42,7 @@ const termsCards = [
     badge: '100% Direct',
     points: [
       'All tuition, exam, and hostel fees must be paid directly to the official bank account of the college.',
-      'Sri Vaari never accepts or collects cash tuition fees, donations, or capitation deposits.',
+      'Sri Vaari Educational Groups never accepts or collects cash tuition fees, donations, or capitation deposits.',
     ],
   },
   {
@@ -61,7 +61,7 @@ function TermsConditionsPage() {
   const { openEnquiry } = useEnquiry()
 
   useEffect(() => {
-    document.title = 'Terms & Conditions | Sri Vaari Educational Counselling'
+    document.title = 'Terms & Conditions | Sri Vaari Educational Groups'
   }, [])
 
   return (

@@ -1,6 +1,6 @@
 /**
  * Global Contact & Organization Information
- * Sri Vaari Educational Counselling
+ * Sri Vaari Educational Groups
  */
 
 export const contactInfo = {

@@ -1,6 +1,6 @@
 /**
  * Courses for 10th, 11th & 12th Standards Data
- * Sri Vaari Educational Counselling
+ * Sri Vaari Educational Groups
  */
 
 export const schoolBoards = [

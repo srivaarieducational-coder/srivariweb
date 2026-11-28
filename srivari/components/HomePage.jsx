@@ -301,7 +301,7 @@ function HomePage() {
               <div className="map-placeholder__icon-wrapper">
                 <MapPin size={28} aria-hidden="true" />
               </div>
-              <strong className="map-placeholder__title">Sri Vaari Advisory Center</strong>
+              <strong className="map-placeholder__title">Sri Vaari Educational Groups Advisory Center</strong>
               <span className="map-placeholder__address">{contactInfo.officeLocation}</span>
               <span className="map-placeholder__note">In-person counselling sessions available by appointment</span>
             </div>

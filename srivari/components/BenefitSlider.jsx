@@ -77,7 +77,7 @@ function BenefitSlider({ className = '' }) {
       <div
         className="benefit-slider benefit-slider--mobile"
         role="region"
-        aria-label="Why Choose Sri Vaari slideshow"
+        aria-label="Why Choose Sri Vaari Educational Groups slideshow"
       >
         <div
           ref={viewportRef}

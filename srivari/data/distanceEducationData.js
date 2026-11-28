@@ -1,6 +1,6 @@
 /**
  * Distance Mode Education Course Data
- * Sri Vaari Educational Counselling
+ * Sri Vaari Educational Groups
  */
 
 export const distanceUniversities = [
@@ -293,7 +293,7 @@ export const distanceBenefits = [
     text: 'Exam centers located in all major district headquarters across Tamil Nadu, Karnataka, and South India for easy travel on exam days.',
   },
   {
-    title: 'End-to-End Sri Vaari Support',
+    title: 'End-to-End Sri Vaari Educational Groups Support',
     text: 'From university selection and application verification to hall ticket alerts, study material coordination, and assignment submissions, we guide you at every single step.',
   },
 ]

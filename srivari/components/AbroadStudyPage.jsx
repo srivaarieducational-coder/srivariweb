@@ -17,7 +17,7 @@ function AbroadStudyPage() {
   // Dynamic SEO meta titles
   useEffect(() => {
     if (slug && country) {
-      document.title = `${country.courseTitle} | Sri Vaari Educational Counselling`
+      document.title = `${country.courseTitle} | Sri Vaari Educational Groups`
       const metaDesc = document.querySelector('meta[name="description"]')
       if (metaDesc) {
         metaDesc.setAttribute(
@@ -26,12 +26,12 @@ function AbroadStudyPage() {
         )
       }
     } else {
-      document.title = 'Abroad Studies - Choose Your Favourite Destination | Sri Vaari Educational Counselling'
+      document.title = 'Abroad Studies - Choose Your Favourite Destination | Sri Vaari Educational Groups'
       const metaDesc = document.querySelector('meta[name="description"]')
       if (metaDesc) {
         metaDesc.setAttribute(
           'content',
-          'Explore top global study destinations across Europe, Americas, Asia, and Oceania with Sri Vaari Educational Counselling. Discover NMC/WHO-recognized MBBS and global degree programs.'
+          'Explore top global study destinations across Europe, Americas, Asia, and Oceania with Sri Vaari Educational Groups. Discover NMC/WHO-recognized MBBS and global degree programs.'
         )
       }
     }

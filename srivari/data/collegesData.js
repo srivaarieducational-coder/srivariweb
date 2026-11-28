@@ -112,7 +112,7 @@ const engAssetModules = makeAssetMap('Engineering', [
 ])
 
 const commonFaqs = [
-  ['How can I apply for admission?', 'Begin with an advisory conversation with Sri Vaari Educational Counselling. We guide you through eligibility, documentation, counselling rounds, and seat allotment.'],
+  ['How can I apply for admission?', 'Begin with an advisory conversation with Sri Vaari Educational Groups. We guide you through eligibility, documentation, counselling rounds, and seat allotment.'],
   ['What are the eligibility criteria for admissions?', 'Candidates must meet the educational prerequisites (10+2 with required subjects) and qualifying entrance exam criteria (such as NEET for Medical or TNEA/entrance rank for Engineering).'],
   ['Are scholarships or educational loan guidance provided?', 'Yes, we assist with institutional scholarship applications and provide complete documentation support for nationalized bank educational loans.'],
   ['Can we arrange campus visits before admission?', 'Yes, we help arrange guided campus tours to evaluate infrastructure, academic laboratories, hostel facilities, and placement track records.'],
@@ -434,8 +434,8 @@ function parseAssetsToColleges(assetModules, regionName, stateName) {
             '24/7 Emergency & Critical Care Training',
           ],
       admission: isEng
-        ? `Admissions to B.E./B.Tech and PG engineering programs at ${cleanName} are conducted through TNEA/CET counselling, State quota rounds, and Management/NRI quota guidance. Sri Vaari Educational Counselling provides complete support.`
-        : `Admissions to MBBS and PG Medical programs at ${cleanName} are conducted through NEET counselling, State quota rounds, and Management/NRI quota guidance. Sri Vaari Educational Counselling provides complete guidance.`,
+        ? `Admissions to B.E./B.Tech and PG engineering programs at ${cleanName} are conducted through TNEA/CET counselling, State quota rounds, and Management/NRI quota guidance. Sri Vaari Educational Groups provides complete support.`
+        : `Admissions to MBBS and PG Medical programs at ${cleanName} are conducted through NEET counselling, State quota rounds, and Management/NRI quota guidance. Sri Vaari Educational Groups provides complete guidance.`,
       eligibility: isEng
         ? '10+2 with Physics, Mathematics & Chemistry (min. 45% aggregate for General, 40% for Reserved categories) / State CET / JEE Score.'
         : '10+2 with Physics, Chemistry, Biology & English (min. 50% aggregate for General, 40% for Reserved categories) + Valid NEET UG Score.',
@@ -593,7 +593,7 @@ export const abroadColleges = [
       { label: 'Residency Duration', value: '1 year supervised rotatory internship' },
       { label: 'Academic Requirements', value: '10+2 with 50% aggregate in Physics, Chemistry, Biology & valid NEET clearance' },
       { label: 'Recognition', value: 'NMC | WHO | WFME | FAIMER | UNESCO' },
-      { label: 'Entrance Test Required', value: 'NEET UG Qualified (Direct admission through Sri Vaari guidance)' },
+      { label: 'Entrance Test Required', value: 'NEET UG Qualified (Direct admission through Sri Vaari Educational Groups guidance)' },
       { label: 'Top Universities', value: 'Kazakh National Medical University, Semey State Medical University, West Kazakhstan Marat Ospanov Medical University, Astana Medical University' },
       { label: 'Average Tuition Fee', value: 'INR 15 Lakhs to 24 Lakhs (Total 5-Year Program)' },
       { label: 'Average Annual Living Cost', value: 'INR 1.2 Lakhs to 1.8 Lakhs per year' },

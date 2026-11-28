@@ -11,7 +11,7 @@ export default function App({ Component, pageProps }: AppProps) {
     <>
       <Head>
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Sri Vaari Educational Counselling — Education &amp; Career Guidance</title>
+        <title>Sri Vaari Educational Groups — Education &amp; Career Guidance</title>
         <meta
           name="description"
           content="Clear and personalized education, course, and college guidance to help students make confident career decisions."
