@@ -13,6 +13,11 @@ export const schoolBoards = [
     desc: 'National open school board established by the Govt. of India. Offers secondary (10th) and senior secondary (12th) certifications with nationwide recognition.',
   },
   {
+    id: 'tamil-nadu-open-school',
+    name: 'Tamil Nadu Open School',
+    image: '/images/boards/Tamil Nadu Open School.png',
+  },
+  {
     id: 'sikkim-open-school',
     name: 'Sikkim Open School Board',
     shortName: 'BOSSE Sikkim',

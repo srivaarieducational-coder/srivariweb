@@ -49,7 +49,7 @@ function DistanceEducationPage() {
           </h1>
 
           <p className="page-hero__lead distance-hero__lead page-hero-lead">
-            Advance your career or resume interrupted education with UGC-DEB recognized degrees from premier universities including <strong>Alagappa University</strong>, <strong>Manonmaniam Sundaranar University</strong>, and <strong>Bharathidasan University</strong>. Study at your own pace with zero study-gap penalties.
+            Advance your career or resume interrupted education with UGC-DEB recognized degrees from premier universities including <strong>Alagappa University</strong>, <strong>Manonmaniam Sundaranar University</strong>, <strong>Bharathidasan University</strong>, and <strong>Tamil Nadu Open University</strong>. Study at your own pace with zero study-gap penalties.
           </p>
 
           <div className="distance-hero__features page-hero-features">

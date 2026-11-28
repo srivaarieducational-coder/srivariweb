@@ -441,6 +441,16 @@ function Navbar() {
                             <span>Bharathidasan University</span>
                           </Link>
                         </li>
+                        <li className="mega-menu__sublocations-item">
+                          <Link
+                            href="/distance-education/tamil-nadu-open-university"
+                            className="mega-menu__sublocation-link"
+                            onClick={() => setActiveDropdown(null)}
+                          >
+                            <MapPin size={12} className="mega-menu__sublocation-icon" aria-hidden="true" />
+                            <span>Tamil Nadu Open University</span>
+                          </Link>
+                        </li>
                       </ul>
                     </div>
                   </div>

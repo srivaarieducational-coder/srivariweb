@@ -34,6 +34,12 @@ export const distanceUniversities = [
     highlight: 'Acclaimed center for distance & online education with high academic standards, prompt exam schedules, and extensive study centers.',
     popularCourses: ['B.Com (CA)', 'B.Sc IT', 'BBA', 'M.Com', 'M.Sc IT', 'MBA Financial / HR Management'],
   },
+  {
+    id: 'tamil-nadu-open-university',
+    name: 'Tamil Nadu Open University',
+    shortName: 'Tamil Nadu Open University',
+    image: '/images/universities/Tamil Nadu Open University.png',
+  },
 ]
 
 export const distanceCourseCards = [
