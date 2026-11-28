@@ -25,7 +25,7 @@ const socialLinks = [
   },
   {
     name: 'Instagram',
-    href: 'https://www.instagram.com',
+    href: 'https://www.instagram.com/sri_vaari_educational?utm_source=qr&bqrl=MWlmajdoZmk4c2ppMg==',
     bg: 'radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%)',
     icon: (
       <svg viewBox="0 0 24 24" width="18" height="18" fill="#ffffff" aria-hidden="true">

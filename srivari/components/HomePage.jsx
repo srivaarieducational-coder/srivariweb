@@ -2,8 +2,10 @@ import {
   Award,
   BookOpen,
   CheckCircle2,
+  ClipboardCheck,
   Clock3,
   GraduationCap,
+  Globe2,
   Heart,
   HeartHandshake,
   Landmark,
@@ -76,27 +78,55 @@ function HomePage() {
 
               {/* Hero Content (Right on Desktop, Downside on Mobile) */}
               <div className="home-hero-split__content">
-                <h1 className="home-hero-split__title-clean hero-entrance-title">
-                  WELCOME TO SRI VAARI EDUCATIONAL GROUPS
-                </h1>
-
-                <div className="hero__check-paragraphs hero-entrance-paragraphs">
-                  <p className="hero__check-para-text">
-                    With 15 years of experience, Sri Vaari Educational Groups has been a trusted mentor for students aspiring to achieve academic excellence, proudly assisting more than 10,000 aspirants in securing admissions to premier colleges and universities across the nation and abroad.
-                  </p>
-
-                  <p className="hero__check-para-text hero__check-para-text--desktop-only">
-                    From identifying the ideal career pathway in Medical, Engineering, Allied Health Sciences, or Management to navigating entrance cut-offs and quota counselling, our dedicated advisors provide end-to-end guidance tailored to each student's goals.
-                  </p>
-
-                  <p className="hero__check-para-text hero__check-para-text--desktop-only">
-                    Join the thousands of successful doctors, engineers, and professionals who have trusted Sri Vaari Educational Groups to turn their ambitions into reality and build enduring career success.
-                  </p>
+                <div className="home-hero-split__welcome-heading">
+                  <img
+                    src="/logo.png"
+                    alt="Sri Vaari Educational Groups logo"
+                    className="home-hero-split__welcome-logo"
+                    width="56"
+                    height="56"
+                  />
+                  <h1 className="home-hero-split__title-clean hero-entrance-title">
+                    WELCOME TO SRI VAARI EDUCATIONAL GROUPS
+                  </h1>
+                  <ul className="home-hero-split__keywords" aria-label="Our services">
+                    {[
+                      { label: 'Education', Icon: GraduationCap },
+                      { label: 'Admission', Icon: ClipboardCheck },
+                      { label: 'Training', Icon: BookOpen },
+                      { label: 'Global Opportunities', Icon: Globe2 },
+                    ].map(({ label, Icon }) => (
+                      <li className="home-hero-split__keyword" key={label}>
+                        <span className="home-hero-split__keyword-icon">
+                          <Icon size={17} strokeWidth={1.8} aria-hidden="true" />
+                        </span>
+                        <span className={`home-hero-split__keyword-label${label === 'Global Opportunities' ? ' home-hero-split__keyword-label--global' : ''}`}>
+                          {label}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
 
-                <div className="hero__note hero-entrance-note">
-                  <CheckCircle2 size={16} aria-hidden="true" />
-                  <span>Your initial counselling consultation is completely free of charge.</span>
+                <div className="home-hero-split__body">
+                  <div className="hero__check-paragraphs hero-entrance-paragraphs">
+                    <p className="hero__check-para-text">
+                      With 15 years of experience, Sri Vaari Educational Groups has been a trusted mentor for students aspiring to achieve academic excellence, proudly assisting more than 10,000 aspirants in securing admissions to premier colleges and universities across the nation and abroad.
+                    </p>
+
+                    <p className="hero__check-para-text hero__check-para-text--desktop-only">
+                      From identifying the ideal career pathway in Medical, Engineering, Allied Health Sciences, or Management to navigating entrance cut-offs and quota counselling, our dedicated advisors provide end-to-end guidance tailored to each student's goals.
+                    </p>
+
+                    <p className="hero__check-para-text hero__check-para-text--desktop-only">
+                      Join the thousands of successful doctors, engineers, and professionals who have trusted Sri Vaari Educational Groups to turn their ambitions into reality and build enduring career success.
+                    </p>
+                  </div>
+
+                  <div className="hero__note hero-entrance-note">
+                    <CheckCircle2 size={16} aria-hidden="true" />
+                    <span>Your initial counselling consultation is completely free of charge.</span>
+                  </div>
                 </div>
               </div>
             </div>

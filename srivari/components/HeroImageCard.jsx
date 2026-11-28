@@ -1,14 +1,13 @@
 import { useEffect, useRef, useState } from 'react'
 import { scrollToContact } from '../utils/scrollToContact'
-import SriVaariEmblem from './SriVaariEmblem'
 
 const heroSlides = [
   {
     src: '/images/home-hero-slide-1.png',
     fallbackSrc: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80',
-    alt: 'Welcome to Sri Vaari Educational Groups - A Brighter Tomorrow Begins Here',
-    title: 'WELCOME TO SRI VAARI EDUCATIONAL GROUPS',
-    lines: ['WELCOME TO SRI VAARI EDUCATIONAL', 'GROUPS'],
+    alt: 'Your journey to success starts here with Sri Vaari Educational Groups',
+    title: 'YOUR JOURNEY TO SUCCESS STARTS HERE',
+    lines: ['YOUR JOURNEY TO SUCCESS', 'STARTS HERE'],
     bgClass: 'hero-image-card__slide--bg-1',
   },
   {
@@ -161,11 +160,6 @@ function HeroImageCard({ onContactClick, onEnquire }) {
           </clipPath>
         </defs>
       </svg>
-
-      {/* Top-Left Notch (Enlarged Circular Emblem Seal with Center Logo) */}
-      <div className="hero-image-card__notch hero-image-card__notch--tl hero-entrance-badge">
-        <SriVaariEmblem className="hero-image-card__logo--emblem" />
-      </div>
 
       {/* Bottom-Right Notch (Contact Us Button) */}
       <div className="hero-image-card__notch hero-image-card__notch--br">
