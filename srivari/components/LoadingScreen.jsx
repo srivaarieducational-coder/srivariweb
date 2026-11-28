@@ -45,12 +45,9 @@ function LoadingScreen() {
         <div className="app-page-loader__logo-wrap">
           <div className="app-page-loader__ring" aria-hidden="true" />
           <img
-            src="/sri_vaari_emblem.svg"
+            src="/logo.png"
             alt="Sri Vaari Educational Groups Logo"
             className="app-page-loader__logo"
-            onError={(e) => {
-              e.currentTarget.src = '/logo.png'
-            }}
           />
         </div>
       </div>

@@ -3628,74 +3628,6 @@ main {
   color: #ffffff;
 }
 
-.hero-image-card__logo {
-  width: 100%;
-  height: 100%;
-  max-width: 50px;
-  max-height: 50px;
-  object-fit: contain;
-  display: block;
-  background: transparent !important;
-  border: none !important;
-  box-shadow: none !important;
-  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.3));
-  margin: auto;
-  transform: translate(-3px, -3px);
-}
-
-.hero-image-card__logo--emblem {
-  width: 82px;
-  height: 82px;
-  max-width: 82px;
-  max-height: 82px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  filter: drop-shadow(0 2px 8px rgba(10, 37, 88, 0.18));
-  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), filter 0.25s ease;
-  margin: auto;
-}
-
-.hero-image-card__logo--emblem:hover {
-  transform: scale(1.05);
-  filter: drop-shadow(0 6px 20px rgba(10, 37, 88, 0.35));
-}
-
-/* Sri Vaari Educational Groups Emblem Badge & Center Logo */
-.sri-vaari-emblem {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.sri-vaari-emblem__svg {
-  width: 100%;
-  height: 100%;
-  display: block;
-  user-select: none;
-  overflow: visible;
-}
-
-.sri-vaari-emblem__logo {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 46%;
-  height: 46%;
-  object-fit: contain;
-  pointer-events: none;
-  filter: drop-shadow(0 1.5px 3.5px rgba(10, 37, 88, 0.2));
-  transition: transform 0.25s ease;
-}
-
-.hero-image-card__logo--emblem:hover .sri-vaari-emblem__logo {
-  transform: translate(-50%, -50%) scale(1.08);
-}
-
 /* Desktop View (>= 768px): Extend Image tightly into Logo & Button Curves */
 @media (min-width: 48rem) {
 
@@ -3748,26 +3680,6 @@ main {
     transform: translateY(-2px);
     box-shadow: 0 6px 20px rgba(0, 102, 255, 0.5);
     color: #ffffff;
-  }
-
-  .hero-image-card__logo {
-    width: 48px;
-    height: 48px;
-    max-width: 48px;
-    max-height: 48px;
-    transform: translate(-3px, -8px);
-  }
-
-  .hero-image-card__logo--emblem {
-    width: 88px;
-    height: 88px;
-    max-width: 88px;
-    max-height: 88px;
-    transform: none;
-  }
-
-  .hero-image-card__logo--emblem:hover {
-    transform: scale(1.05);
   }
 
   .hero-image-card__top-content {
@@ -10868,7 +10780,7 @@ a.site-footer__contact-link:hover .site-footer__contact-icon svg {
 }
 
 /* ==========================================================================
-   FULL-SCREEN PAGE LOADER (MATCHING EMBLEM DESIGN)
+   FULL-SCREEN PAGE LOADER (ANIMATED BRAND LOGO)
    ========================================================================== */
 .app-page-loader {
   position: fixed;
@@ -10923,7 +10835,6 @@ a.site-footer__contact-link:hover .site-footer__contact-icon svg {
   width: 120px;
   height: 120px;
   object-fit: contain;
-  border-radius: 50%;
   animation: loaderLogoPulse 1.8s ease-in-out infinite;
   filter: drop-shadow(0 4px 16px rgba(10, 37, 88, 0.12));
 }
