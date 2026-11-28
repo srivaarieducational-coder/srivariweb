@@ -331,8 +331,15 @@ function HomePage() {
               <div className="map-placeholder__icon-wrapper">
                 <MapPin size={28} aria-hidden="true" />
               </div>
-              <strong className="map-placeholder__title">Sri Vaari Educational Groups Advisory Center</strong>
-              <span className="map-placeholder__address">{contactInfo.officeLocation}</span>
+              <strong className="map-placeholder__title">Our Branches</strong>
+              <div className="map-placeholder__branches">
+                {contactInfo.officeLocations.map((location) => (
+                  <div className="map-placeholder__branch" key={location.label}>
+                    <strong>{location.label}</strong>
+                    <span>{location.address}</span>
+                  </div>
+                ))}
+              </div>
               <span className="map-placeholder__note">In-person counselling sessions available by appointment</span>
             </div>
           </div>

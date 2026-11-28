@@ -5534,6 +5534,32 @@ a.contact-card:hover {
   font-weight: 600;
 }
 
+.contact-card__branches {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-top: 0.2rem;
+}
+
+.contact-card__branch {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  font-size: 0.76rem;
+  line-height: 1.4;
+}
+
+.contact-card__branch strong,
+.map-placeholder__branch strong {
+  color: var(--color-ink);
+  font-weight: 700;
+}
+
+.contact-card__branch span,
+.map-placeholder__branch span {
+  color: var(--color-text-muted);
+}
+
 .map-placeholder {
   display: flex;
   flex-direction: column;
@@ -5568,6 +5594,22 @@ a.contact-card:hover {
 .map-placeholder__address {
   font-size: 0.8125rem;
   color: var(--color-text-muted);
+}
+
+.map-placeholder__branches {
+  display: grid;
+  gap: 0.65rem;
+  width: 100%;
+  max-width: 34rem;
+  margin-top: 0.3rem;
+}
+
+.map-placeholder__branch {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  font-size: 0.8rem;
+  line-height: 1.45;
 }
 
 .map-placeholder__note {
@@ -6207,6 +6249,15 @@ select:focus,
   white-space: nowrap;
   text-decoration: none;
   transition: color 0.18s ease;
+}
+
+.site-footer__office-locations {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  white-space: normal;
+  font-size: 0.78rem;
+  line-height: 1.4;
 }
 
 .site-footer__contact-icon {

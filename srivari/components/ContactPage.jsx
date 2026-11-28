@@ -135,8 +135,15 @@ function ContactPage() {
                   <MapPin size={20} />
                 </span>
                 <div className="contact-card__info">
-                  <small className="contact-card__label">Headquarters</small>
-                  <strong className="contact-card__value">{contactInfo.officeLocation}</strong>
+                  <small className="contact-card__label">Our Branches</small>
+                  <div className="contact-card__branches">
+                    {contactInfo.officeLocations.map((location) => (
+                      <div className="contact-card__branch" key={location.label}>
+                        <strong>{location.label}</strong>
+                        <span>{location.address}</span>
+                      </div>
+                    ))}
+                  </div>
                 </div>
               </div>
             </div>
@@ -146,8 +153,15 @@ function ContactPage() {
               <div className="map-placeholder__icon-wrapper">
                 <MapPin size={28} aria-hidden="true" />
               </div>
-              <strong className="map-placeholder__title">Sri Vaari Educational Groups Advisory Center</strong>
-              <span className="map-placeholder__address">{contactInfo.officeLocation}</span>
+              <strong className="map-placeholder__title">Our Branches</strong>
+              <div className="map-placeholder__branches">
+                {contactInfo.officeLocations.map((location) => (
+                  <div className="map-placeholder__branch" key={location.label}>
+                    <strong>{location.label}</strong>
+                    <span>{location.address}</span>
+                  </div>
+                ))}
+              </div>
               <span className="map-placeholder__note">In-person counselling sessions available by appointment</span>
             </div>
           </div>

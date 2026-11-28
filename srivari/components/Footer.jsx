@@ -92,7 +92,13 @@ function Footer() {
               <span className="site-footer__contact-icon" aria-hidden="true">
                 <MapPin size={16} />
               </span>
-              <span>{contactInfo.officeLocation}</span>
+              <span className="site-footer__office-locations">
+                {contactInfo.officeLocations.map((location) => (
+                  <span key={location.label}>
+                    <strong>{location.label}:</strong> {location.address}
+                  </span>
+                ))}
+              </span>
             </div>
             <div className="site-footer__contact-item">
               <span className="site-footer__contact-icon" aria-hidden="true">
