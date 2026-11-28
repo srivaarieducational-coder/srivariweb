@@ -5,7 +5,7 @@ import { contactInfo } from '../data/contactInfo'
 const socialLinks = [
   {
     name: 'WhatsApp',
-    href: contactInfo.whatsappUrl || 'https://wa.me/919342999268',
+    href: contactInfo.whatsappUrl || 'https://wa.me/919940808983',
     bg: '#25d366',
     icon: (
       <svg viewBox="0 0 24 24" width="19" height="19" fill="#ffffff" aria-hidden="true">

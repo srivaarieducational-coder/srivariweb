@@ -5,16 +5,16 @@
 
 export const contactInfo = {
   // Official support phone number
-  phoneDisplay: '+91 93429 99268',
-  phoneHref: 'tel:+919342999268',
+  phoneDisplay: '+91 99408 08983',
+  phoneHref: 'tel:+919940808983',
 
   // Official support email
   email: 'srivaarieducational@gmail.com',
   emailHref: 'mailto:srivaarieducational@gmail.com',
 
   // Official WhatsApp business contact
-  whatsappNumber: '919342999268',
-  whatsappUrl: 'https://wa.me/919342999268?text=Hello%2C%20I%20would%20like%20education%20counselling%20guidance.',
+  whatsappNumber: '919940808983',
+  whatsappUrl: 'https://wa.me/919940808983?text=Hello%2C%20I%20would%20like%20education%20counselling%20guidance.',
 
   // Office Location
   officeLocation: 'Tamil Nadu, India',
