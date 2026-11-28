@@ -82,7 +82,7 @@ function HomePage() {
 
                 <div className="hero__check-paragraphs hero-entrance-paragraphs">
                   <p className="hero__check-para-text">
-                    With over 27 years of experience since 1997, Sri Vaari Educational Groups has been a trusted mentor for students aspiring to achieve academic excellence, proudly assisting more than 10,000 aspirants in securing admissions to premier colleges and universities across the nation and abroad.
+                    With 15 years of experience, Sri Vaari Educational Groups has been a trusted mentor for students aspiring to achieve academic excellence, proudly assisting more than 10,000 aspirants in securing admissions to premier colleges and universities across the nation and abroad.
                   </p>
 
                   <p className="hero__check-para-text hero__check-para-text--desktop-only">
@@ -113,7 +113,7 @@ function HomePage() {
                   <span className="why-choose-banner__desc--desktop-only">
                     Choosing Sri Vaari Educational Groups means partnering with dedicated educational advisors committed to your future.{' '}
                   </span>
-                  With over <strong>27 years of expertise</strong> and direct relationships with premier institutions, we transform confusing cut-offs and stressful admission procedures into a clear, confident path to your dream college.
+                  With <strong>15 years of expertise</strong> and direct relationships with premier institutions, we transform confusing cut-offs and stressful admission procedures into a clear, confident path to your dream college.
                 </p>
 
                 {/* 4 Core Pillars */}
@@ -183,7 +183,7 @@ function HomePage() {
                     <GraduationCap size={22} aria-hidden="true" />
                   </div>
                   <div className="hero__badge-text">
-                    <strong>27+ Years &amp; 10,000+ Students</strong>
+                    <strong>15 Years &amp; 10,000+ Students</strong>
                     <span>Securing admissions across the nation</span>
                   </div>
                 </div>

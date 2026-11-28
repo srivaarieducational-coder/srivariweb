@@ -123,7 +123,7 @@ function AbroadCountryDetail({ country, onContact }) {
                 <span className="abroad-promo-icon-wrap" aria-hidden="true">
                   <Calendar size={19} />
                 </span>
-                <span className="abroad-promo-text">Since 1997</span>
+                <span className="abroad-promo-text">15 Years of Experience</span>
               </li>
               <li className="abroad-promo-feature">
                 <span className="abroad-promo-icon-wrap" aria-hidden="true">
